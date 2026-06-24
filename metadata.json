@@ -1,0 +1,6 @@
+{
+  "name": "SMK Negeri 6 Tebo Portal",
+  "description": "Situs resmi SMK Negeri 6 Tebo dengan profil sekolah, program keahlian, berita terkini, dan portal pendaftaran siswa baru (SPMB) beserta dashboard admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

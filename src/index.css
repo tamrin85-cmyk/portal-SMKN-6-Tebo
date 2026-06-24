@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --color-brand-50: #f5f3ff;
+  --color-brand-100: #e0e7ff;
+  --color-brand-500: #6366f1;
+  --color-brand-600: #4f46e5;
+  --color-brand-700: #4338ca;
+  --color-brand-950: #0b0a1f;
+  --color-vibrant-pink: #ec4899;
+  --color-vibrant-purple: #a855f7;
+  --color-vibrant-cyan: #06b6d4;
+  --color-vibrant-emerald: #10b981;
+  --color-vibrant-amber: #f59e0b;
+  --color-vibrant-rose: #f43f5e;
+}
+
+/* Background Animated Mesh */
+.bg-mesh {
+  background-color: #0b0a1f;
+  background-image: 
+    radial-gradient(at 10% 20%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+    radial-gradient(at 90% 10%, rgba(236, 72, 153, 0.12) 0px, transparent 50%),
+    radial-gradient(at 50% 80%, rgba(168, 85, 247, 0.15) 0px, transparent 50%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-nav {
+  background: rgba(11, 10, 31, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.glass-input:focus {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: #6366f1;
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+}
+
+/* 3D Premium Open Book */
+.book-wrapper {
+  perspective: 2500px;
+}
+
+.book-container {
+  transform-style: preserve-3d;
+  background-color: #fcfcf9;
+  background-image: 
+    linear-gradient(90deg, rgba(239,228,210,0.4) 0%, rgba(255,255,255,0) 10%),
+    radial-gradient(circle, rgba(0,0,0,0.015) 8%, transparent 9%);
+  background-size: 100% 100%, 14px 14px;
+  border-radius: 12px;
+  border: 4px solid #3d2516;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.8);
+}
+
+.book-spine {
+  background: linear-gradient(to right, 
+    rgba(0,0,0,0.2) 0%, 
+    rgba(0,0,0,0.45) 50%, 
+    rgba(0,0,0,0.2) 100%
+  );
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0a1f;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b3b5c;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6366f1;
+}
+
